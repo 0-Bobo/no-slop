@@ -1,6 +1,6 @@
 # no-slop
 
-three opencode skills that keep agent-written code and ui from turning into
+four opencode skills that keep agent-written code and ui from turning into
 slop. built on lauren tan's [all code is slop](https://youtu.be/O_zcc6Xl12g)
 and her [prompt library](https://poteto.fyi/en/prompts/).
 
@@ -17,6 +17,14 @@ preflight guard, a property test. verification runs before anything counts as
 done. prose is the last resort, not the first. comes with a bootstrap playbook
 for existing projects and 12 words that each compress one quality ask into one
 instruction.
+
+### [tone](skills/tone/SKILL.md)
+
+the house voice. dry, declarative, confident: one idea per sentence, no
+hedging, no intensifiers, no marketing adjectives, no throat-clearing. a tell
+list of machine-prose markers, three ordered passes (cut, ground, read-aloud),
+and before/after pairs in `references/voice.md`. pairs with no-slop: no-slop
+decides what prose survives; tone decides how the survivors sound.
 
 ### [apple-terminal-style](skills/apple-terminal-style/SKILL.md)
 
