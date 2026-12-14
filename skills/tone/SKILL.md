@@ -29,7 +29,7 @@ stop. Short is a feature. Every rule here yields the same move — cut.
    "77 routes" over "comprehensive API surface".
 6. **No throat-clearing.** Never open with "This document describes…" or "In
    this guide…". Open with the thing itself. Never close with "In conclusion"
-   or a summary of what was just said. End when done.
+   or a summary. End when done.
 7. **The reader is a peer.** No hand-holding, no rhetorical questions, no
    "simply" or "just", no exclamation marks, no emoji, no apologies.
 8. **Imperative for instructions.** "Run `make check`." Not "You can run
