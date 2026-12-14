@@ -44,6 +44,8 @@ stop. Short is a feature. Every rule here yields the same move — cut.
     is a test (see the no-slop skill).
 12. **No citations for voice.** Principles stand on their own. If a rule
     cannot survive without a name attached, it is not a rule.
+13. **Capitalize sentence starts.** All-lowercase prose is chat-window
+    style. Sentences and proper nouns take their capitals.
 
 ## Tell list
 
