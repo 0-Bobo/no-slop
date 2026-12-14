@@ -11,7 +11,7 @@ Answer three questions before writing anything:
 - What are the project's categorical constraints (zero dependencies, dual
   runtime, hot-path allocations, banned APIs)? These are facts about the
   domain, and they decide which tools apply.
-- Is there ONE command that runs every local check? If not, write one: a
+- Is there one command that runs every local check? If not, write one: a
   small script that chains the existing gates and exits non-zero on the
   first failure. Verification is the entrypoint: an agent needs a single
   command to close its own loop.
@@ -29,7 +29,7 @@ Typical CPython project:
 - CI running the one command on every push.
 
 Constraint projects (zero-dep, dual-runtime, embedded): stock linters
-usually cannot express the real invariant, for example "valid Jython 2.7
+rarely can express the real invariant, for example "valid Jython 2.7
 AND CPython 3 at once". Write a small bespoke guard script instead: regex
 or AST checks that fail on the specific forbidden pattern, chained into the
 one command. `tools/preflight.py` in SwissArmyRename is the pattern: it

@@ -5,7 +5,7 @@ description: "Apply the dark, macOS-Terminal-inspired design system (near-black 
 
 # Apple Terminal style
 
-A dark, flat, monospace-leaning design language modeled on macOS Terminal.app, generalized from the Triage security-tool UI so it works for a web app, a native/desktop app, or a plain text note, not just a website.
+A dark, flat, monospace-leaning design language modeled on macOS Terminal.app, generalized from the Triage security-tool UI so it works for a web app, a native/desktop app, or a plain text note.
 
 ## Core tokens
 
@@ -22,7 +22,7 @@ Colors (near-black base, no pure grays-only palette):
 | `--green` | `#57b76a` | Success / ok |
 | `--red` | `#e2635f` | Error / danger |
 | `--yellow` | `#d4bb55` | Warning |
-| `--radius` | `6px` | The ONLY corner radius anywhere. Flat, not rounded-card-heavy. |
+| `--radius` | `6px` | The only corner radius anywhere. Flat, not rounded-card-heavy. |
 
 Copy-paste starter with the exact values. Reuse these; never invent a new color or radius:
 
@@ -42,13 +42,13 @@ Copy-paste starter with the exact values. Reuse these; never invent a new color 
 }
 ```
 
-Tertiary/muted text (timestamps, line numbers, placeholder hints) uses `#8f8f8f`, measured at ≈6.0:1 on `--bg` and ≈6.5:1 on `--bg2`, both clearing WCAG AA (4.5:1). Never go lighter-muted than this for anything that must be read, only for genuinely decorative chrome.
+Tertiary/muted text (timestamps, line numbers, placeholder hints) uses `#8f8f8f`, measured at ≈6.0:1 on `--bg` and ≈6.5:1 on `--bg2`, both clearing WCAG AA (4.5:1). Anything lighter is decorative only; never for text that must be read.
 
 Typography is two families, used by role, never mixed within one text run:
 - **Sans (Geist Sans or system equivalent: SF Pro, Inter)**: all prose, labels, buttons, headings, notes body text.
 - **Mono (Geist Mono or system equivalent: SF Mono, JetBrains Mono)**: anything that is data, i.e. code, file paths, hashes, IDs, addresses, log/terminal output, raw numbers in a table.
 
-A separate `--font-display` may be used for large headings only; it should still be a geometric sans, not a serif or script face, since this style never uses serifs.
+A separate `--font-display` may be used for large headings only; geometric sans, never a serif or script face.
 
 ## Terminal chrome (the signature element)
 

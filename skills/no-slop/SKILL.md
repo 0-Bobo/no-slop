@@ -36,7 +36,7 @@ mistake → can it be made impossible or deterministic?
 ```
 
 Delete existing instances every time: a guardrail plus one surviving example
-just teaches the next agent that the workaround worked once.
+teaches the next agent that the workaround works.
 
 If the same correction happens twice, stop correcting and change the
 environment: fix the API, add the type, write the check. Micromanaging
@@ -76,12 +76,12 @@ any agent can close its own loop.
 - Every bug fixed becomes a regression test; where a whole class of inputs
   exists, promote it to a property test.
 - Layer verification: constraints first, empirical tests second, formal
-  methods only where invariants really matter (state machines, concurrency,
+  methods only where invariants are load-bearing (state machines, concurrency,
   determinism).
 
 ## Prose budget
 
-Rules grow from observed failures, not from foresight. Start with almost no
+Rules grow from observed failures, not from foresight. Start with no
 AGENTS.md; each recurring failure earns one short rule until it can be
 promoted into a check. Audit agent-facing prose periodically: anything that
 restates code gets deleted; anything enforceable becomes a lint rule, type,
