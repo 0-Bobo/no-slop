@@ -61,6 +61,11 @@ Invasiveness is cheap; repetition compounds.
 (`useEffect` is the canonical example). Ban it, or wrap it in an API that
 makes the wrong usage impossible.
 
+**Em dashes.** The em dash is the loudest typographic tell of machine
+prose, and it spreads by imitation like every other weed. A period, a
+comma, or a colon carries the pause. Never use one: not in docs, not in
+comments, not in commit messages, not in UI strings.
+
 ## Verification is the entrypoint
 
 An agent that cannot run its own work cannot be trusted with autonomy.
