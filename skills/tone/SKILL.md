@@ -12,7 +12,7 @@ description: >
 
 Prose is shipped surface. A README that hedges reads like the code behind it
 hedges. The voice is dry, declarative, and confident: state the fact, then
-stop. Short is a feature. Every rule here yields the same move — cut.
+stop. Short is a feature. Every rule here yields the same move: cut.
 
 ## The rules
 
@@ -25,7 +25,7 @@ stop. Short is a feature. Every rule here yields the same move — cut.
 4. **No intensifiers.** "very", "really", "extremely", "highly" mark a wrong
    noun. Replace the noun ("very fast" → the actual number).
 5. **No marketing.** powerful, seamless, robust, blazing, world-class,
-   next-generation, cutting-edge — all out. A number beats an adjective:
+   next-generation, cutting-edge: all out. A number beats an adjective:
    "77 routes" over "comprehensive API surface".
 6. **No throat-clearing.** Never open with "This document describes…" or "In
    this guide…". Open with the thing itself. Never close with "In conclusion"
@@ -46,6 +46,8 @@ stop. Short is a feature. Every rule here yields the same move — cut.
     cannot survive without a name attached, it is not a rule.
 13. **Capitalize sentence starts.** All-lowercase prose is chat-window
     style. Sentences and proper nouns take their capitals.
+14. **No em dashes.** A period, a comma, or a colon carries the pause.
+    Never use one.
 
 ## Tell list
 
@@ -56,7 +58,7 @@ leverage · robust · seamless · delve · comprehensive · crucial · vital ·
 landscape · ecosystem (metaphorical) · unlock · empower · streamline ·
 foster · showcase · elevate · journey · realm · tapestry
 
-Constructions: "not just X but Y" · "Whether you're X or Y" · "X, Y, and Z"
+Constructions: em dashes · "not just X but Y" · "Whether you're X or Y" · "X, Y, and Z"
 triples where two of the three are filler · rhetorical questions · bullet
 points that restate the previous bullet · passive voice hiding the actor.
 
@@ -64,11 +66,11 @@ points that restate the previous bullet · passive voice hiding the actor.
 
 Apply in order; stop when a pass finds nothing:
 
-1. **Cut pass** — delete hedges, intensifiers, connective tissue, restated
+1. **Cut pass**: delete hedges, intensifiers, connective tissue, restated
    ideas. Every fact must survive.
-2. **Ground pass** — replace every abstraction with a file, command, number,
+2. **Ground pass**: replace every abstraction with a file, command, number,
    or error string.
-3. **Read-aloud pass** — any sentence you stumble on gets split or shortened.
+3. **Read-aloud pass**: any sentence you stumble on gets split or shortened.
 
 A shorter version that keeps every fact is strictly better. When two drafts
 tie, ship the shorter one.
