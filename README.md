@@ -1,6 +1,6 @@
 # no-slop
 
-four opencode skills that keep agent-written code and ui from turning into
+four skills that keep agent-written code and ui from turning into
 slop. built on lauren tan's [all code is slop](https://youtu.be/O_zcc6Xl12g)
 and her [prompt library](https://poteto.fyi/en/prompts/).
 
@@ -44,30 +44,25 @@ one check command is the proof bar.
 
 ## install
 
-point opencode at this repo and git pull keeps everything fresh:
-
-```jsonc
-// ~/.config/opencode/opencode.json (global) or <project>/.opencode/opencode.json
-{
-  "skills": [
-    "C:\\Projects\\no-slop\\skills"
-  ]
-}
-```
-
-or copy one skill:
+clone the repo once; a git pull updates every skill:
 
 ```sh
 git clone https://github.com/0-Bobo/no-slop
-cp -r no-slop/skills/no-slop ~/.config/opencode/skills/
+```
+
+point your agent's skills directory at `no-slop/skills/` (global or per
+project), or copy a single skill into it:
+
+```sh
+cp -r no-slop/skills/no-slop <your-agent-skills-dir>/
 ```
 
 ## commands
 
 [commands/apple-review.md](commands/apple-review.md) reviews code against
 apple-terminal-style: violations with file:line and the exact token to use.
-reads first, edits only when asked. copy it to
-`~/.config/opencode/commands/`.
+reads first, edits only when asked. copy it to your agent's commands
+directory.
 
 ## the rules this repo follows
 

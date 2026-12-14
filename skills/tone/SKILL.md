@@ -18,8 +18,8 @@ stop. Short is a feature. Every rule here yields the same move — cut.
 
 1. **Declarative sentences.** Subject, verb, object, fact. Lead with what the
    thing is, not with how you feel about it.
-2. **One idea per sentence.** Two commas in a sentence usually mean two
-   sentences. Split them.
+2. **One idea per sentence.** Two commas in a sentence mean two sentences.
+   Split them.
 3. **No hedging.** Delete "might", "arguably", "it's worth noting",
    "importantly", "somewhat", "relatively". Either state it or don't write it.
 4. **No intensifiers.** "very", "really", "extremely", "highly" mark a wrong
@@ -48,7 +48,7 @@ stop. Short is a feature. Every rule here yields the same move — cut.
 ## Tell list
 
 Words and constructions that mark machine-written or marketing prose. If one
-shows up, rewrite the sentence, don't just swap the word:
+shows up, rewrite the sentence. A word swap is not a rewrite:
 
 leverage · robust · seamless · delve · comprehensive · crucial · vital ·
 landscape · ecosystem (metaphorical) · unlock · empower · streamline ·

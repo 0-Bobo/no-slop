@@ -1,6 +1,6 @@
 # Voice: before / after
 
-Pairs show the edit, not just the rule. Left is how it slipped out; right is
+Each pair shows one edit. Left is how it slipped out; right is
 how it ships.
 
 ## 1. README intro
