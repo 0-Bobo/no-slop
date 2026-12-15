@@ -71,5 +71,10 @@ directory.
 2. Skills carry method and judgment. Anything deterministic lives in code.
 3. Status colors never travel alone; they carry a label.
 
+## license
+
+[CC BY 4.0](LICENSE). The interface craft section in no-slop adapts
+[heydamir/unslop](https://github.com/heydamir/unslop), also CC BY 4.0.
+
 Thanks to [Lauren Tan](https://x.com/poteto) for the talk that shaped this.
 Geist is Vercel's font.
