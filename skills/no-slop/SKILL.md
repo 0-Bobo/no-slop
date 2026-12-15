@@ -1,6 +1,6 @@
 ---
 name: no-slop
-description: Anti-slop engineering method from Lauren Tan's "All Code Is Slop" talk and prompt library. Use when writing, reviewing, fixing, or refactoring code; when the same mistake gets corrected twice; when deciding where to spend quality effort; when setting up or auditing a project's lint, types, tests, or agent-facing prose; when verifying work; and whenever the user mentions slop, guardrails, lint rules, the trust pyramid, gardening the codebase, or poteto.
+description: Anti-slop engineering method from Lauren Tan's "All Code Is Slop" talk and prompt library, with UI craft rules adapted from heydamir/unslop. Use when writing, reviewing, fixing, or refactoring code; when the same mistake gets corrected twice; when deciding where to spend quality effort; when setting up or auditing a project's lint, types, tests, or agent-facing prose; when verifying work; when auditing or polishing a UI so it stops looking AI-generated; and whenever the user mentions slop, unslop, guardrails, lint rules, the trust pyramid, gardening the codebase, or poteto.
 ---
 
 # No Slop
@@ -44,7 +44,7 @@ agents means you will be correcting forever.
 
 ## Weeds
 
-Three weeds spread because agents copy them. Pull them on sight.
+Four weeds spread because agents copy them. Pull them on sight.
 
 **Justifying comments.** A comment explaining why a shortcut is acceptable
 is an escape hatch, and the next agent will reuse it. If code needs
@@ -65,6 +65,41 @@ makes the wrong usage impossible.
 prose, and it spreads by imitation like every other weed. A period, a
 comma, or a colon carries the pause. Never use one: not in docs, not in
 comments, not in commit messages, not in UI strings.
+
+## Interface craft
+
+Adapted from heydamir/unslop (CC BY 4.0) and applied with the project's UI
+design system. A UI pass is a redline audit, not a vibe: work one layer at a
+time across the whole screen, and scale the change to the audit. Heavy slop
+gets the full pass. Light slop gets only what the audit found. A clean screen
+gets two or three exact suggestions, applied only if the user agrees.
+
+- Chrome stays quiet; richness lives in one or two moments of real content.
+  One accent, three text roles, one tinted neutral ramp; semantic colors only
+  where they carry meaning.
+- Derive a direction from the product (what it does, for whom, its world, its
+  moments, one signature detail) before editing. "Clean", "modern", "sleek",
+  "minimal" describe every template, so they describe nothing.
+- Same thing, same size. Everything on a 4px grid; space inside a group is
+  smaller than space between groups; icons, labels and numbers each sit in
+  one aligned column.
+- Nested radii add up: inner radius equals outer radius minus the padding
+  between them, never less than 4.
+- Copy: no exclamation marks, no greeting headlines, no unverified claims,
+  no trailing periods on short strings, sentence case, short labels,
+  plausible mock data, numbers in one format with tabular figures.
+- Type: weights 400 to 600, no uppercase tracked labels, no italic emphasis,
+  no negative tracking on small text.
+- Motion: nothing loops that is not live; no bouncy springs or hover
+  scaling; transitions name their properties; never animate layout
+  properties.
+- Do not replace removed decoration with new decoration, and do not swap one
+  trend for another (glass, grain, noise, neon, bento).
+- Template check: if you swapped in another product's name and the screen
+  still fits, the direction is not pushed hard enough. Push it in the copy,
+  the signature detail and the visual, never in more chrome.
+- Verify by rendering: screenshot before, fix, render again, and compare
+  against the audit list. Anything still on the list gets fixed.
 
 ## Verification is the entrypoint
 
